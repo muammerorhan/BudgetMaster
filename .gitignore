@@ -1,0 +1,10 @@
+# .NET / Visual Studio build outputs
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# Local runtime data & course assignment PDF
+**/Veriler/
+oop proje bilgileri.pdf
